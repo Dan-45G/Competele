@@ -1,0 +1,22 @@
+.header {
+  padding: 1rem;
+  background: #111;
+}
+
+.hero {
+  height: 80vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
